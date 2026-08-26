@@ -1,0 +1,11 @@
+/*  imports */
+
+@import url("global.css");
+@import url("utilities.css");
+@import url("variables.css");
+
+@import url("./components/navbar.css");
+@import url("./components/footer.css");
+@import url("./components/card.css");
+@import url("./components/button.css");
+@import url("./components/modal.css");

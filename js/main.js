@@ -1,0 +1,1 @@
+/* Global JS: Navbar scroll behavior, theme listeners, and mobile hamburger menu  */
