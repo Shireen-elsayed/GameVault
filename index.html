@@ -13,27 +13,108 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700&display=swap"
         rel="stylesheet">
-    
+
     <!-- 2. FontAwesome Icons -->
-    <!-- <link rel="stylesheet" href="webfonts/all.min.css"> -->
-    
+    <link rel="stylesheet" href="css/all.min.css">
+
     <!-- 3. Master Stylesheet (Which imports all internal CSS) -->
     <link rel="stylesheet" href="css/style.css">
-    
+
     <!-- 4. Page-Specific Style (Optional: loaded only on pages that need it) -->
-    <!-- <link rel="stylesheet" href="css/pages/home.css"> -->
+    <link rel="stylesheet" href="css/home.css">
 
 </head>
 
 <body>
-<header></header>
-<main>
-</main>
+    <header class="navbar" id="navbar">
+        <nav class="container d-flex justify-between align-center flex-nowrap">
+            <div class="logo d-flex align-center gap-5">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor"
+                        strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                </svg> GameVault
+            </div>
+            <ul class="nav-links d-flex justify-between align-center gap-15">
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="favourites.html">Favourites</a></li>
+            </ul>
+            <div class="desktop-nav d-flex align-center gap-15">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <button class="btn sign-btn">Sign In</button>
+            </div>
+            <button class="bars-icon" type="button" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
-<script src="./js/helpers.js"></script>
-<script src="./js/api.js"></script>
-<script src="./js/main.js"></script>
-<script src="./js/pages/home.js"></script>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu">
+                <ul>
+                    <li class="active">
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="games.html">Games</a>
+                    </li>
+                    <li>
+                        <a href="favourites.html">Favourites</a>
+                    </li>
+                </ul>
+
+                <button class="btn sign-btn">Sign In</button>
+            </div>
+        </nav>
+
+    </header>
+    <section class="hero-sec">
+        <div>
+            <p class="hero-p1">DISCOVER YOUR NEXT ADVENTURE</p>
+            <h1></h1>
+            <p class="desc">Command your longship across treacherous northern seas, raid fortified monasteries, and forge an
+                empire through cuning ...</p>
+            <div class="hero-spans d-flex flex-nowrap">
+                <span class="btn d-flex flex-nowrap align-center justify-center"><i class="fa-star fa-solid"></i>
+                    <span class="rate">9.2</span></span>
+                <span class="span-year">2024</span>
+                <span class="genres">Action.Adventure</span>
+            </div>
+            <div class="hero-btns d-flex flex-nowrap">
+                <button class="btn"><i class="fa-solid fa-play"></i> Explore Game</button>
+                <button class="btn btn-2">Browse Genres</button>
+            </div>
+        </div>
+    </section>
+    <main class="container">
+    </main>
+
+    <footer class="container">
+        <div class="footer d-flex flex-column align-center justify-center">
+            <h3 class="logo" style="font-size: 20px;
+                font-weight: 700;
+                font-family: var(--font-display);
+                color: var(--color-primary);
+                text-decoration: none;">GameVault</h3>
+            <p>&copy; 2026 GameVault. Built for discovery.</p>
+            <ul class="d-flex align-center justify-between gap-15">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="games.html">Games</a>
+                </li>
+                <li>
+                    <a href="favourites.html">Favourites</a>
+                </li>
+            </ul>
+        </div>
+
+    </footer>
+
+    <script src="./js/helpers.js"></script>
+    <script src="./js/api.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/pages/home.js"></script>
 </body>
 
 </html>

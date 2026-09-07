@@ -74,6 +74,23 @@
   flex-wrap: nowrap;
 }
 
+.gap-5 {
+  gap: 5px;
+}
+
+.gap-10 {
+  gap: 10px;
+}
+
+.gap-15 {
+  gap: 15px;
+}
+
+/* Font */
+.font-bold{
+  font-weight: bold;
+}
+
 /* Text */
 .text-left {
   text-align: left;
@@ -177,7 +194,7 @@
 
 /* Container */
 .container {
-  width: 90%;
+  width: 80%;
   max-width: 1440px;
   margin: 0 auto;
 }

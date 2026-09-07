@@ -3,7 +3,7 @@
 const apiKey = "354eab90ad0f4e17913e3ab170514268";
 const apiUrl = "https://api.rawg.io/api";
 
-//Home Page, Popular Right Now,New Releases,Featured Games
+///Home Page, Popular Right Now,New Releases,Featured Games
 async function getHomePageGames(ordering = "-rating", pageSize = 10) {
   const url = `${apiUrl}/games?key=${apiKey}&ordering=${ordering}&page_size=${pageSize}`;
   const response = await fetch(url);
@@ -38,7 +38,7 @@ async function getGames(pageSize = 20, page = 1) {
   return data;
 }
 
-getGames(20,2).then(game=>console.log(game.results));
+// getGames(20,2).then(game=>console.log(game.results));
 /* ----------------------------------------*/
 
 //Home Page,Browse by Genre

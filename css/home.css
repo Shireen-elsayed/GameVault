@@ -1,0 +1,283 @@
+/* ==================== Navbar ==================== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    z-index: var(--z-sticky);
+
+    background-color: transparent;
+    border-bottom: 1px solid transparent;
+
+    transition: background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* ---------- Logo ---------- */
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: var(--font-display);
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* ---------- Mobile Menu Button ---------- */
+
+.navbar .bars-icon {
+    display: block;
+    width: 38px;
+    height: 38px;
+    padding: 8px;
+
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar .bars-icon i {
+    color: #F5F5F5;
+    font-size: 20px;
+}
+
+/* ---------- Desktop Navigation ---------- */
+
+.nav-links,
+.desktop-nav {
+    display: none;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    color: var(--color-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Active link */
+
+.nav-links li.active a {
+    color: #F5F5F5;
+}
+
+.nav-links li.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: var(--color-primary);
+}
+
+/* Search icon */
+
+.desktop-nav i {
+    color: var(--color-muted);
+    font-size: 20px;
+}
+
+/* ---------- Scrolled Navbar ---------- */
+
+.navbar.scrolled {
+    background-color: #0E0C0C;
+    border-color: var(--color-border);
+}
+
+
+/* ==================== Mobile Menu ==================== */
+
+.mobile-menu {
+    display: none;
+}
+
+.navbar.menu-open .mobile-menu {
+    display: block;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    padding: 10px 10%;
+    background-color: #0E0C0C;
+
+    border-top: 1px solid var(--color-border);
+}
+
+/* Mobile links */
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-menu li {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mobile-menu a {
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+.mobile-menu li.active a {
+    color: #F5F5F5;
+}
+
+/* Don't show desktop-style red underline in mobile menu */
+
+.mobile-menu li.active::after {
+    display: none;
+}
+
+/* Mobile Sign In */
+
+.mobile-menu .sign-btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ==================== Hero section ==================== */
+.hero-sec {
+    padding-top: 150px;
+    padding-inline: 20vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: var(--gradient-hero-overlay);
+}
+
+.hero-sec .hero-p1 {
+    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    margin-bottom: 12px;
+    color: var(--color-primary-dark);
+}
+
+.hero-sec .desc {
+    color: var(--color-muted);
+    font-weight: 600;
+}
+
+.hero-spans {
+    color: var(--color-dimmed);
+    font-weight: 400;
+    margin-block: 15px;
+
+    .span-year {
+        margin-inline: 15px;
+    }
+}
+
+.hero-spans .btn {
+    color: var(--color-background);
+    background-color: var(--color-success);
+    padding: 4px 8px;
+
+    i {
+        font-size: 12px;
+    }
+}
+
+.hero-btns {
+    margin-top: 50px;
+}
+
+.hero-btns .btn-2 {
+    margin-left: 20px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+}
+
+
+
+
+
+
+
+
+/* ==================== Footer ==================== */
+footer {
+    color: var(--color-muted);
+    padding-block: 20px;
+    font-size: 14px;
+}
+
+.footer {
+    gap: 15px;
+    margin: 0 auto;
+}
+
+.footer ul li:hover {
+    color: #F5F5F5;
+}
+
+/* ==================== Desktop ==================== */
+
+@media (min-width: 768px) {
+
+    .nav-links,
+    .desktop-nav {
+        display: flex;
+    }
+
+    .navbar .bars-icon {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: none !important;
+    }
+
+    .hero-sec {
+        width: 100%;
+        min-height: 70vh;
+    }
+
+    .hero-sec>div {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+
+    .hero-sec .hero-p1 {
+        font-size: 1rem;
+    }
+
+    .hero-sec h1 {
+        font-size: var(--fs-hero);
+        margin-bottom: 30px;
+    }
+
+    .hero-sec .desc {
+        max-width: 70%;
+    }
+
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+@media (min-width: 1024px) {
+    /* .hero-sec>div {
+        max-width: 70%;
+    } */
+}

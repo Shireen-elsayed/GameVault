@@ -18,6 +18,7 @@
     --color-error: #EF4444;
 
     /* === Gradients === */
+    --gradient-hero: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3));
     --gradient-hero-overlay: linear-gradient(180deg, rgba(10, 10, 10, 0.2) 0%, #0A0A0A 100%);
     --gradient-card-overlay: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.95) 100%);
 
@@ -117,4 +118,14 @@
     background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
     background-size: 200% 100%;
     animation: shimmer 1.5s infinite;
+}
+
+.btn {
+    color: var(--color-foreground);
+    background-color: var(--color-primary);
+    border: transparent;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
 }
